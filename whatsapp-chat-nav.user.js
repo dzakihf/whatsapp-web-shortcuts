@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         WhatsApp chat navigation
-// @namespace    https://github.com/dzakihf/ugm-autologin
+// @namespace    https://github.com/dzakihf/whatsapp-web-shortcuts
 // @version      1.1
 // @description  WhatsApp Web: Ctrl+, = chat sebelumnya (atas), Ctrl+. = chat berikutnya (bawah).
 // @match        https://web.whatsapp.com/*

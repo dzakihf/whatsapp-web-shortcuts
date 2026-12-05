@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         WhatsApp message select + reply
-// @namespace    https://github.com/dzakihf/ugm-autologin
+// @namespace    https://github.com/dzakihf/whatsapp-web-shortcuts
 // @version      3.3
 // @description  WhatsApp Web: Shift+Tab (dari kotak ketik) = pilih bubble paling bawah, Up/Down = navigasi native, E = edit, R = reply, Delete = hapus untuk semua orang (tanpa konfirmasi), Esc = kembali ke kotak ketik.
 // @match        https://web.whatsapp.com/*
